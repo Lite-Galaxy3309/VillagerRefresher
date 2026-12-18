@@ -1,0 +1,21 @@
+name: VillagerRefresher
+version: 1.0.0
+main: com.minecraftwork.villagerrefresher.VillagerRefresherPlugin
+api-version: '1.20'
+author: MinecraftWork
+description: 村民刷新器 —— 右键未被交易过的村民,重新生成他的交易 (Paper 1.20.1)
+website: https://localhost/
+
+commands:
+  vrefresh:
+    description: 村民刷新器管理指令
+    usage: /vrefresh [give [玩家] [数量]|reload|help]
+    aliases: [villagerrefresh, cunmin, 村民刷新]
+
+permissions:
+  villagerrefresher.use:
+    description: 允许手持村民刷新器右键村民刷新交易
+    default: true
+  villagerrefresher.admin:
+    description: 允许使用 /vrefresh give 与 /vrefresh reload
+    default: op

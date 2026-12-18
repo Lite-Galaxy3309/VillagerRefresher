@@ -1,0 +1,32 @@
+# ============================================================
+#  VillagerRefresher - Paper 1.20.1
+#  村民刷新器:手持物品右键一个「有职业且未被交易过」的村民,
+#  即可重新生成他的交易(效果等同挖掉职业方块再放回去)。
+#  修改后执行 /vrefresh reload 生效。
+# ============================================================
+
+settings:
+  # 刷新成功后是否消耗掉手中的刷新器。false = 可重复使用。
+  consume-item: false
+  # 同一玩家两次刷新的冷却秒数,0 = 无冷却
+  cooldown-seconds: 0
+  play-sounds: true
+
+item:
+  name: '&a村民刷新器'
+  lore:
+    - '&7右键未被交易过的村民'
+    - '&7即可重新生成它的交易'
+    - '&8效果等同挖掉并放回职业方块'
+
+messages:
+  prefix: '&8[&a刷新&8] &r'
+  no-permission: '&c你没有权限使用这个物品。'
+  no-profession: '&c这个村民没有职业,无法刷新。'
+  already-traded: '&c这个村民已经被交易过,交易已锁定,无法刷新。'
+  success: '&a已刷新 &f{villager}&a 的交易,共 &f{count} &a条。'
+  failed: '&c刷新失败,请确认它旁边还有对应的职业方块。'
+  cooldown: '&c请等待 &f{seconds} &c秒再刷新。'
+  reloaded: '&a配置已重载。'
+  gave: '&a已给予 &f{player} &a一个村民刷新器。'
+  player-only: '&c该指令只能由玩家执行。'
